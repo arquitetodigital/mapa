@@ -4,14 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>120 Diagnósticos Prontos de Ar-Condicionado Automotivo</title>
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#0a2540">
 <meta name="description" content="120 diagnósticos prontos para achar o defeito do ar do carro antes de trocar qualquer peça.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:ital,wght@0,700;0,800;0,900;1,700&display=swap" rel="stylesheet">
 <!-- ===== CONFIG: preencha os links do checkout e o pixel ===== -->
 <script>
 window.CFG={
-  checkoutBasico:"",    // Plano Básico (R$ 17,90)
+  checkoutBasico:"",    // Plano Básico (R$ 19,90)
   checkoutCompleto:"",  // Plano Completo (R$ 27,90)
+  checkoutCompletoPopup:"", // Completo do pop-up do Básico (R$ 25,90)
   pixel:"2251275608948864"  // Pixel da Meta (MIND.IA)
 };
 </script>
@@ -34,7 +39,7 @@ window.CFG={
   !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
   fbq('init',window.CFG.pixel);
   fbq('track','PageView');
-  fbq('track','ViewContent',Object.assign({content_ids:['ac-automotivo-120'],value:17.90},ACA.produto));
+  fbq('track','ViewContent',Object.assign({content_ids:['ac-automotivo-120'],value:19.90},ACA.produto));
 })();
 </script>
 <style>
@@ -207,6 +212,20 @@ footer p.c{font-size:16px;font-weight:600;opacity:1}
   .sticky{display:block}
   .card-navy{padding:24px 18px}
 }
+/* ---------- pop-up do Básico (upsell para o Completo por R$ 25,90) ---------- */
+.pop{position:fixed;inset:0;z-index:90;background:rgba(10,37,64,.78);display:grid;grid-template-columns:minmax(0,460px);justify-content:center;align-content:center;letter-spacing:0;padding:18px;animation:fadein .25s ease}
+.pop[hidden]{display:none}
+.pop-box{background:#fff;border-radius:22px;width:100%;box-sizing:border-box;padding:34px 24px 24px;text-align:center;position:relative;display:flex;flex-direction:column;gap:12px;box-shadow:0 30px 80px rgba(0,0,0,.35);border:4px solid var(--verde);animation:popin .35s cubic-bezier(.2,1.3,.4,1)}
+.pop-x{position:absolute;top:8px;right:14px;background:none;border:0;font-size:30px;line-height:1;color:#64748b;cursor:pointer}
+.pop-tag{align-self:center;background:#e5484d;color:#fff;font-family:Poppins,Arial,sans-serif;font-weight:800;font-size:12.5px;letter-spacing:.06em;padding:7px 16px;border-radius:99px;animation:pulso 1.6s infinite}
+.pop-box h3{font-family:Poppins,Arial,sans-serif;font-size:26px;line-height:1.15;color:var(--navy)}.pop-box h3 em{font-style:normal;color:var(--laranja)}
+.pop-box p{color:#475569;font-family:Inter,sans-serif;font-weight:500;font-size:15.5px;line-height:1.45}.pop-box p b{color:var(--ink)}
+.pop-preco{font-family:Poppins,Arial,sans-serif;font-weight:900;font-size:clamp(30px,9vw,46px);line-height:1;color:var(--verde);white-space:nowrap}
+.pop-preco s{font-size:20px;color:#e5484d;margin-right:6px;font-weight:700}
+.pop-box .btn{width:100%;font-size:16px;padding:18px 14px;animation:none}
+.pop-no{color:#64748b;font-weight:700;font-size:14px;text-decoration:underline;margin-top:2px}
+@keyframes popin{from{transform:scale(.85);opacity:0}to{transform:none;opacity:1}}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
 </style>
 </head>
 <body>
@@ -227,9 +246,9 @@ footer p.c{font-size:16px;font-weight:600;opacity:1}
 <!-- HERO -->
 <section class="hero">
   <span class="pill-nome">120 Diagnósticos de Ar-Condicionado Automotivo</span>
-  <h1>120 diagnósticos prontos para achar o defeito do ar do carro antes de trocar qualquer peça</h1>
+  <h1><span style="color:var(--laranja)">120 diagnósticos prontos</span> para achar o defeito do ar do carro antes de trocar qualquer peça</h1>
   <p class="sub">prontos para abrir no celular ou imprimir e consultar durante o atendimento, com o capô aberto na sua frente.</p>
-  <div class="hero-img"><img src="assets/capa-hero.jpg" data-ph="capa-hero.webp · mockup do guia + páginas + bônus (GPT)" alt="120 Diagnósticos Prontos de Ar-Condicionado Automotivo"></div>
+  <div class="hero-img"><img src="assets/capa-hero.webp" data-ph="capa-hero.webp · mockup do guia + páginas + bônus (GPT)" alt="120 Diagnósticos Prontos de Ar-Condicionado Automotivo"></div>
   <ul class="lista-ouro">
     <li><svg class="i"><use href="#ck"/></svg>1 defeito por página: sintoma, causas, verificações e próximo passo</li>
     <li><svg class="i"><use href="#ck"/></svg>Organizado em 8 blocos, do "não gela" aos híbridos com R-1234yf</li>
@@ -246,15 +265,15 @@ footer p.c{font-size:16px;font-weight:600;opacity:1}
   <h2>Veja como são os diagnósticos que você vai receber</h2>
   <div data-car>
     <div class="carrossel">
-      <div><img src="assets/vitrine-celular.jpg" data-ph="vitrine-celular.webp · mão segurando o celular com o diagnóstico, capô aberto ao fundo (GPT)" alt="Diagnóstico aberto no celular" loading="lazy"></div>
-      <div><img src="assets/vitrine-04.jpg" alt="Diagnóstico 001" loading="lazy"></div>
-      <div><img src="assets/vitrine-05.jpg" alt="Diagnóstico 020" loading="lazy"></div>
-      <div><img src="assets/vitrine-09.jpg" alt="Diagnóstico 031" loading="lazy"></div>
-      <div><img src="assets/vitrine-06.jpg" alt="Diagnóstico 047" loading="lazy"></div>
-      <div><img src="assets/vitrine-10.jpg" alt="Diagnóstico 076" loading="lazy"></div>
-      <div><img src="assets/vitrine-11.jpg" alt="Diagnóstico 100" loading="lazy"></div>
-      <div><img src="assets/vitrine-12.jpg" alt="Diagnóstico 118" loading="lazy"></div>
-      <div><img src="assets/vitrine-02.jpg" alt="Índice por sintoma" loading="lazy"></div>
+      <div><img src="assets/vitrine-celular.webp" data-ph="vitrine-celular.webp · mão segurando o celular com o diagnóstico, capô aberto ao fundo (GPT)" alt="Diagnóstico aberto no celular" loading="lazy"></div>
+      <div><img src="assets/vitrine-04.webp" alt="Diagnóstico 001" loading="lazy"></div>
+      <div><img src="assets/vitrine-05.webp" alt="Diagnóstico 020" loading="lazy"></div>
+      <div><img src="assets/vitrine-09.webp" alt="Diagnóstico 031" loading="lazy"></div>
+      <div><img src="assets/vitrine-06.webp" alt="Diagnóstico 047" loading="lazy"></div>
+      <div><img src="assets/vitrine-10.webp" alt="Diagnóstico 076" loading="lazy"></div>
+      <div><img src="assets/vitrine-11.webp" alt="Diagnóstico 100" loading="lazy"></div>
+      <div><img src="assets/vitrine-12.webp" alt="Diagnóstico 118" loading="lazy"></div>
+      <div><img src="assets/vitrine-02.webp" alt="Índice por sintoma" loading="lazy"></div>
     </div>
     <div class="dots"></div>
   </div>
@@ -275,11 +294,11 @@ footer p.c{font-size:16px;font-weight:600;opacity:1}
 <section class="dor">
   <div data-car>
     <div class="carrossel">
-      <div><img src="assets/vitrine-06.jpg" alt="" loading="lazy"></div>
-      <div><img src="assets/vitrine-10.jpg" alt="" loading="lazy"></div>
-      <div><img src="assets/vitrine-11.jpg" alt="" loading="lazy"></div>
-      <div><img src="assets/vitrine-12.jpg" alt="" loading="lazy"></div>
-      <div><img src="assets/vitrine-09.jpg" alt="" loading="lazy"></div>
+      <div><img src="assets/vitrine-06.webp" alt="" loading="lazy"></div>
+      <div><img src="assets/vitrine-10.webp" alt="" loading="lazy"></div>
+      <div><img src="assets/vitrine-11.webp" alt="" loading="lazy"></div>
+      <div><img src="assets/vitrine-12.webp" alt="" loading="lazy"></div>
+      <div><img src="assets/vitrine-09.webp" alt="" loading="lazy"></div>
     </div>
   </div>
   <p class="ap">Com os 120 diagnósticos você...</p>
@@ -307,7 +326,7 @@ footer p.c{font-size:16px;font-weight:600;opacity:1}
     <span class="pill-verde">⚡ ACESSO IMEDIATO</span>
     <h3>Para parar de trocar peça no chute e perder dinheiro com garantia.</h3>
     <p>Você explica ao cliente o defeito com segurança, passa o orçamento certo e atende mais carros por dia, sem ficar procurando vídeo na internet.</p>
-    <img class="mock" src="assets/recebe.jpg" data-ph="recebe.webp · guia + páginas espalhadas (GPT)" alt="" loading="lazy">
+    <img class="mock" src="assets/recebe.webp" data-ph="recebe.webp · guia + páginas espalhadas (GPT)" alt="" loading="lazy">
     <ul class="lista-branca">
       <li><svg class="i"><use href="#ck"/></svg>Bloco 1: Não gela ou gela pouco (15 diagnósticos)</li>
       <li><svg class="i"><use href="#ck"/></svg>Bloco 2: Compressor e embreagem (15)</li>
@@ -331,10 +350,10 @@ footer p.c{font-size:16px;font-weight:600;opacity:1}
   <p class="bonus-sub">Você também vai receber…</p>
   <span class="pill-laranja">🎁 4 BÔNUS EXCLUSIVOS</span>
   <div class="bonus-grid">
-    <div class="bn"><div class="img"><span class="tag">BÔNUS #1</span><img src="assets/bonus-1.jpg" data-ph="bonus-1.webp · capa Tabela de Pressões (GPT)" alt="" loading="lazy"></div><div class="bd"><h3>Tabela de Pressões e Temperaturas</h3><p>Pressões por temperatura ambiente e o que cada combinação do manifold indica, com a tabela de bolso da temperatura de saída.</p><div class="val"><span>Valor: <s>R$27</s> GRÁTIS</span></div></div></div>
-    <div class="bn"><div class="img"><span class="tag">BÔNUS #2</span><img src="assets/bonus-2.jpg" data-ph="bonus-2.webp · capa Checklist do Compressor (GPT)" alt="" loading="lazy"></div><div class="bd"><h3>Checklist Antes de Trocar o Compressor</h3><p>Os itens que você confere antes de passar o orçamento mais caro do ar: verificações elétricas e mecânicas, compressor variável, o que trocar junto e a primeira partida.</p><div class="val"><span>Valor: <s>R$27</s> GRÁTIS</span></div></div></div>
-    <div class="bn"><div class="img"><span class="tag">BÔNUS #3</span><img src="assets/bonus-3.jpg" data-ph="bonus-3.webp · capa +30 Erros de Reparo (GPT)" alt="" loading="lazy"></div><div class="bd"><h3>+30 Erros de Reparo que Fazem o Cliente Voltar</h3><p>O erro, o que ele causa e como evitar: carga, vácuo e óleo, montagem e vedação, entrega do carro.</p><div class="val"><span>Valor: <s>R$27</s> GRÁTIS</span></div></div></div>
-    <div class="bn"><div class="img"><span class="tag">BÔNUS #4</span><img src="assets/bonus-4.jpg" data-ph="bonus-4.webp · capa Guia de Vácuo e Carga (GPT)" alt="" loading="lazy"></div><div class="bd"><h3>Guia de Ferramentas, Vácuo e Carga pelo Peso</h3><p>O básico bem feito, passo a passo: ferramentas por prioridade, vácuo e teste de estanqueidade, carga pelo peso e reposição de óleo.</p><div class="val"><span>Valor: <s>R$27</s> GRÁTIS</span></div></div></div>
+    <div class="bn"><div class="img"><span class="tag">BÔNUS #1</span><img src="assets/bonus-1.webp" data-ph="bonus-1.webp · capa Tabela de Pressões (GPT)" alt="" loading="lazy"></div><div class="bd"><h3>Tabela de Pressões e Temperaturas</h3><p>Pressões por temperatura ambiente e o que cada combinação do manifold indica, com a tabela de bolso da temperatura de saída.</p><div class="val"><span>Valor: <s>R$27</s> GRÁTIS</span></div></div></div>
+    <div class="bn"><div class="img"><span class="tag">BÔNUS #2</span><img src="assets/bonus-2.webp" data-ph="bonus-2.webp · capa Checklist do Compressor (GPT)" alt="" loading="lazy"></div><div class="bd"><h3>Checklist Antes de Trocar o Compressor</h3><p>Os itens que você confere antes de passar o orçamento mais caro do ar: verificações elétricas e mecânicas, compressor variável, o que trocar junto e a primeira partida.</p><div class="val"><span>Valor: <s>R$27</s> GRÁTIS</span></div></div></div>
+    <div class="bn"><div class="img"><span class="tag">BÔNUS #3</span><img src="assets/bonus-3.webp" data-ph="bonus-3.webp · capa +30 Erros de Reparo (GPT)" alt="" loading="lazy"></div><div class="bd"><h3>+30 Erros de Reparo que Fazem o Cliente Voltar</h3><p>O erro, o que ele causa e como evitar: carga, vácuo e óleo, montagem e vedação, entrega do carro.</p><div class="val"><span>Valor: <s>R$27</s> GRÁTIS</span></div></div></div>
+    <div class="bn"><div class="img"><span class="tag">BÔNUS #4</span><img src="assets/bonus-4.webp" data-ph="bonus-4.webp · capa Guia de Vácuo e Carga (GPT)" alt="" loading="lazy"></div><div class="bd"><h3>Guia de Ferramentas, Vácuo e Carga pelo Peso</h3><p>O básico bem feito, passo a passo: ferramentas por prioridade, vácuo e teste de estanqueidade, carga pelo peso e reposição de óleo.</p><div class="val"><span>Valor: <s>R$27</s> GRÁTIS</span></div></div></div>
   </div>
 </section>
 
@@ -344,7 +363,7 @@ footer p.c{font-size:16px;font-weight:600;opacity:1}
   <div class="planos-grid">
     <div class="pl basico">
       <h3>PLANO BÁSICO</h3>
-      <img class="mock" src="assets/basico.jpg" data-ph="basico.webp · só o guia (GPT)" alt="" loading="lazy">
+      <img class="mock" src="assets/basico.webp" data-ph="basico.webp · só o guia (GPT)" alt="" loading="lazy">
       <p class="rec">Você recebe:</p>
       <ul>
         <li><svg class="i"><use href="#ck"/></svg>120 Diagnósticos Prontos de Ar-Condicionado Automotivo</li>
@@ -353,14 +372,14 @@ footer p.c{font-size:16px;font-weight:600;opacity:1}
         <li><svg class="i"><use href="#ck"/></svg>Versão A4 e versão para celular</li>
         <li><svg class="i"><use href="#ck"/></svg>Acesso imediato</li>
       </ul>
-      <p class="preco">R$ 17,90</p>
+      <p class="preco">R$ 19,90</p>
       <p class="unico">pagamento único</p>
-      <a class="btn ck" data-plano="basico" data-valor="17.90" href="#planos">Quero o plano básico</a>
+      <a class="btn" id="btn-basico" href="#planos">Quero o plano básico</a>
     </div>
     <div class="pl completo">
       <span class="mv">⚡ MAIS COMPLETO</span>
       <h3>PLANO COMPLETO</h3>
-      <img class="mock" src="assets/completo.jpg" data-ph="completo.webp · guia + 4 bônus (GPT)" alt="" loading="lazy">
+      <img class="mock" src="assets/completo.webp" data-ph="completo.webp · guia + 4 bônus (GPT)" alt="" loading="lazy">
       <span class="destaque">120 diagnósticos + 4 bônus</span>
       <ul>
         <li><svg class="i"><use href="#ck"/></svg>Tudo do plano básico</li>
@@ -434,7 +453,19 @@ footer p.c{font-size:16px;font-weight:600;opacity:1}
   <p class="c">©️ Todos os direitos reservados. Lei nº 9.610/98.</p>
 </footer>
 
-<div class="sticky" id="sticky"><a class="btn go" href="#planos">Quero os diagnósticos · a partir de R$ 17,90</a></div>
+<div class="pop" id="pop" role="dialog" aria-modal="true" aria-labelledby="pop-t" hidden>
+  <div class="pop-box">
+    <button class="pop-x" id="pop-x" aria-label="Fechar">×</button>
+    <span class="pop-tag">ESPERA! OFERTA SÓ NESTA TELA</span>
+    <h3 id="pop-t">Leve o <em>Completo</em> por <span style="white-space:nowrap">R$ 25,90</span></h3>
+    <p>Por só <b>R$ 6 a mais</b> que o Básico, você leva os 120 diagnósticos e os <b>4 bônus</b>, incluindo a Tabela de Pressões e o Checklist Antes de Trocar o Compressor.</p>
+    <div class="pop-preco"><s>R$ 27,90</s> R$ 25,90</div>
+    <a class="btn ck" data-plano="completo-popup" data-valor="25.90" href="#">Sim, quero o Completo por R$ 25,90</a>
+    <a class="pop-no ck" data-plano="basico" data-valor="19.90" href="#">Não, quero só o Básico por R$ 19,90</a>
+  </div>
+</div>
+
+<div class="sticky" id="sticky"><a class="btn go" href="#planos">Quero os diagnósticos · a partir de R$ 19,90</a></div>
 
 <script>
 (function(){
@@ -452,13 +483,23 @@ footer p.c{font-size:16px;font-weight:600;opacity:1}
     }catch(e){ return base; }
   }
   document.querySelectorAll('.ck').forEach(function(a){
-    var base={completo:CFG.checkoutCompleto,basico:CFG.checkoutBasico}[a.dataset.plano];
+    var base={completo:CFG.checkoutCompleto,'completo-popup':CFG.checkoutCompletoPopup,basico:CFG.checkoutBasico}[a.dataset.plano];
     a.href=ckUrl(base);
     a.addEventListener('click',function(){
       a.href=ckUrl(base);
-      track('InitiateCheckout',Object.assign({},ACA.produto,{content_ids:['ac-120-'+a.dataset.plano],content_name:'120 Diagnosticos A/C - Plano '+(a.dataset.plano==='completo'?'Completo':'Basico'),value:parseFloat(a.dataset.valor)}));
+      track('InitiateCheckout',Object.assign({},ACA.produto,{content_ids:['ac-120-'+a.dataset.plano],content_name:'120 Diagnosticos A/C - Plano '+({completo:'Completo','completo-popup':'Completo Pop-up 25,90',basico:'Basico'}[a.dataset.plano]),value:parseFloat(a.dataset.valor)}));
     });
   });
+  // pop-up: o botão do Básico abre a oferta do Completo por R$ 25,90 antes do checkout
+  var pop=document.getElementById('pop');
+  function fechaPop(){ pop.hidden=true; }
+  document.getElementById('btn-basico').addEventListener('click',function(e){
+    e.preventDefault(); pop.hidden=false; pop.querySelector('.btn').focus();
+    track('PopupCompleto2590',Object.assign({},ACA.produto,{value:25.90}),true);
+  });
+  document.getElementById('pop-x').addEventListener('click',fechaPop);
+  pop.addEventListener('click',function(e){ if(e.target===pop) fechaPop(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') fechaPop(); });
   document.querySelectorAll('a.go').forEach(function(a){
     a.addEventListener('click',function(){
       var sec=a.closest('section,div.sticky'); var onde=sec?(sec.id||sec.className.split(' ')[0]):'pagina';
@@ -467,7 +508,7 @@ footer p.c{font-size:16px;font-weight:600;opacity:1}
   });
   var plSec=document.getElementById('planos');
   if(plSec&&'IntersectionObserver' in window){
-    new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){umaVez('planos',function(){track('VerPlanos',Object.assign({},ACA.produto,{value:17.90}),true);});o.disconnect();}})},{threshold:.35}).observe(plSec);
+    new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){umaVez('planos',function(){track('VerPlanos',Object.assign({},ACA.produto,{value:19.90}),true);});o.disconnect();}})},{threshold:.35}).observe(plSec);
   }
   addEventListener('scroll',function(){
     var h=document.documentElement,pct=(h.scrollTop+innerHeight)/h.scrollHeight*100;
