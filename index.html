@@ -6,8 +6,9 @@
 fbq('init','2251275608948864');fbq('track','PageView');fbq('track','ViewContent',{content_name:'180 Mapas Mentales de Anatomía y Fisiología',content_type:'product',content_ids:['180-mapas-anatomia'],value:9.99,currency:'USD'});</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap">
-<link rel="stylesheet" href="style.css"></head><body>
+<link rel="stylesheet" href="style.css?v=2"></head><body>
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2251275608948864&amp;ev=PageView&amp;noscript=1"></noscript>
+<a class="urg" href="#oferta"><span><b>⚡ PRECIO DE LANZAMIENTO</b> 180 mapas por <b>US$ 9.99</b></span><i>Pago único</i></a>
 <header><div><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"></path></svg><b>OFERTA ESPECIAL · 180 MAPAS MENTALES · ACCESO INMEDIATO</b><em>ACCESO DIGITAL</em></div></header>
 <main>
 <section class="hero grid"><img class="art " src="14-neurona.webp" alt="" aria-hidden="true" onerror="this.onerror=null;this.remove()"><div class="w"><div class="txt"><span class="kick">PARA ESTUDIANTES DE MEDICINA Y ENFERMERÍA</span>
@@ -56,7 +57,9 @@ fbq('init','2251275608948864');fbq('track','PageView');fbq('track','ViewContent'
 <nav><a href="#TERMINOS">Términos de Uso</a><a href="#PRIVACIDAD">Política de Privacidad</a><a href="#CONTACTO">Contacto</a></nav>
 <p>© 2026 Anatomía y Fisiología Visual. Todos los derechos reservados.</p><p class="leg">Este material tiene fines exclusivamente educativos. No sustituye libros de referencia, formación académica supervisada ni orientación clínica profesional.</p></div></footer>
 <dialog id="zoom"><img alt=""><button type="button">Cerrar</button></dialog>
+<div class="fijo" id="fijo"><div><span>Pago único</span><b>US$ 9.99</b></div><a href="#oferta">¡Quiero mis 180 mapas!</a></div>
 <script>
+(function(){var f=document.getElementById('fijo'),o=document.getElementById('oferta');if(!('IntersectionObserver' in window))return;new IntersectionObserver(function(e){f.classList.toggle('off',e[0].isIntersecting)},{rootMargin:'0px 0px -35% 0px'}).observe(o)})();
 var d=document.getElementById('zoom');
 document.querySelectorAll('.sheet').forEach(function(b){b.onclick=function(){if(!b.querySelector('img'))return;var i=d.querySelector('img');i.src=b.dataset.img;i.alt=b.dataset.alt;d.showModal()}});
 d.onclick=function(e){if(e.target===d||e.target.tagName==='BUTTON')d.close()};
