@@ -176,3 +176,12 @@ footer{padding-bottom:calc(120px + env(safe-area-inset-bottom))}
 }
 @media (max-width:639px){.urg{font-size:clamp(11px,3.3vw,14px);gap:8px;padding:10px 8px;white-space:nowrap}.urg i{display:none}}
 @media (prefers-reduced-motion:reduce){.fijo{transition:none}}
+
+/* 26/12: total en pesos, formas de pago y páginas reales de los complementos */
+.price .tot{margin-top:18px;padding:14px 16px;border:1.5px dashed color-mix(in oklch,var(--blue) 45%,#fff);border-radius:14px;background:var(--sky);display:grid;gap:2px}
+.tot span{font-size:14px;font-weight:700;color:var(--blue)}.tot b{font-size:30px;font-weight:800;line-height:1.2}.tot small{font-size:13px;color:var(--soft)}
+.pagos{text-align:center}.pagos p{font-size:14px;font-weight:700}.pagos div{margin-top:10px;display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.pagos span{border:1px solid var(--line);border-radius:8px;padding:6px 12px;font-size:14px;font-weight:700;background:#fff}
+.mini{width:112px;flex-shrink:0;align-self:flex-start;padding:0;border:0;background:none;font:inherit;cursor:pointer}
+.mini img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border:1px solid var(--line);border-radius:8px;box-shadow:var(--sh1)}
+.mini span{display:block;margin-top:6px;font-size:12px;font-weight:700;color:var(--blue);text-decoration:underline}
