@@ -26,7 +26,7 @@ header em{font-style:normal;justify-self:end;border:1px solid var(--line);border
 h1{font-size:48px;font-weight:900}
 .hero .lead{margin-top:16px;font-size:18px;color:var(--soft)}
 .chips{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:32px}
-.chips li{display:flex;align-items:center;gap:12px;background:var(--card);border-radius:20px;padding:12px;font-size:14px;font-weight:600;box-shadow:var(--sh1)}
+.chips li{display:grid}.chips a{display:flex;align-items:center;gap:12px;background:var(--card);border-radius:20px;padding:12px;font-size:14px;font-weight:600;box-shadow:var(--sh1)}
 .chips svg.i{width:20px;height:20px;color:var(--blue)}
 .cta{display:inline-flex;align-items:center;justify-content:center;min-height:60px;background:var(--red);color:#fff;border-radius:24px;padding:20px 40px;font-size:18px;line-height:1.55;font-weight:800;text-transform:uppercase;text-align:center;box-shadow:var(--sh3);transition:transform .2s}
 .cta:hover{transform:translateY(-2px)}.cta:active{transform:none}
@@ -44,8 +44,8 @@ h1{font-size:48px;font-weight:900}
 /* faixa */
 .stats{background:var(--card);border-block:1px solid var(--line);padding:0}
 .stats .w{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding-top:32px;padding-bottom:32px}
-.stats .w>div{display:flex;align-items:center;justify-content:center;gap:8px;font-weight:600}
-.stats svg.i{width:28px;height:28px;stroke-width:1.5;color:var(--blue)}.stats .w>div:nth-child(2n) svg{color:var(--red)}
+.stats .w>a{display:flex;align-items:center;justify-content:center;gap:8px;font-weight:600}
+.stats svg.i{width:28px;height:28px;stroke-width:1.5;color:var(--blue)}.stats .w>a:nth-child(2n) svg{color:var(--red)}
 /* títulos */
 .tt{max-width:48rem;margin:0 auto 48px;text-align:center}
 .tt h2{position:relative;font-size:36px;font-weight:800;padding-bottom:18px}
@@ -157,7 +157,7 @@ header>div{padding:12px 16px;gap:8px}header em{display:none}header b{font-size:c
 .cmp .art{width:210px}.cmp .a1{left:-85px;top:6px}.cmp .a2{right:-80px;bottom:10px}
 .vs{grid-template-columns:1fr}.vs>div{padding:26px 20px}.vs li{font-size:16px}.sum{font-size:18px}
 .cta{width:100%;padding:20px 24px;font-size:16px;line-height:1.5}
-.stats .w>div{flex-direction:column;text-align:center;font-size:14px}
+.stats .w>a{flex-direction:column;text-align:center;font-size:14px}
 .g4,.g2,.sol .col{grid-template-columns:1fr}.who .card{width:100%}.sheet{width:240px}
 .main{flex-direction:column;padding:24px}.offer{padding:24px}.price .v{font-size:48px}
 .gar{flex-direction:column;text-align:center;margin:0 16px;padding:24px}}
